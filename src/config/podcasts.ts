@@ -299,7 +299,7 @@ export default [
     castroUrl: 'https://castro.fm/itunes/1341969432',
     breakerUrl: '',
     googlePodcastsUrl: '',
-    rssFeedUrl: 'https://rss.simplecast.com/podcasts/6265/rss',
+    rssFeedUrl: 'https://chantastic.fm/feed.xml',
     applePodcastId: '1341969432',
     twitterUsername: 'reactpodcast',
     hosts: [hosts.chantastic],
